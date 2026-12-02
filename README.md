@@ -1,3 +1,4 @@
+<img width="951" height="480" alt="Screenshot 2026-12-02 at 10 48 57 AM" src="https://github.com/user-attachments/assets/a98f5c1a-d0e2-4d4b-9cf7-5b2c4a17bf25" />
 # Customer Segmentation & Pricing Analysis for Billabong UK
 
 **MSc Business Analytics & AI — Final Analytics Project (Distinction)**  
@@ -114,6 +115,8 @@ One of the most interesting findings was that the consumers with the strongest e
 A universal 15% premium reduced potential market reach by **45.4 percentage points** compared with a 3% premium, but remained within the willingness to pay of 61.8% of premium-receptive consumers.
 
 **Recommendation:** Test modest premiums across mainstream sustainable products and reserve higher premiums for selected product ranges targeting receptive consumers.
+
+<img width="948" height="478" alt="Screenshot 2026-12-02 at 10 49 20 AM" src="https://github.com/user-attachments/assets/c737acfd-a692-48c9-8d61-1b4a5c3255ba" />
 
 ### 4. Retail Performance: Revenue Opportunity Beyond Sales Volume
 
