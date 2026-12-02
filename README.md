@@ -32,6 +32,8 @@ This project addresses four commercial questions:
 
 The objective is to inform product investment, customer targeting and pricing decisions without assuming that sustainability automatically creates commercial value.
 
+<img width="779" height="499" alt="Screenshot 2026-12-02 at 10 46 55 AM" src="https://github.com/user-attachments/assets/0c603554-d04d-47ec-be93-0cb195ae1123" />
+
 ## Methodology:
 
 ### Data Collection, Cleaning & Validation
