@@ -1,4 +1,3 @@
-<img width="951" height="480" alt="Screenshot 2026-12-02 at 10 48 57 AM" src="https://github.com/user-attachments/assets/a98f5c1a-d0e2-4d4b-9cf7-5b2c4a17bf25" />
 # Customer Segmentation & Pricing Analysis for Billabong UK
 
 **MSc Business Analytics & AI — Final Analytics Project (Distinction)**  
