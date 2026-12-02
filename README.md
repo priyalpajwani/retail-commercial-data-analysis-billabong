@@ -73,7 +73,7 @@ Using Python and Microsoft Excel, I checked for duplicates, missing values, inva
 | **Jupyter Notebook** | Documented analytical workflow |
 | **Microsoft Word** | Commercial reporting, executive communication and strategic recommendations |
 
-## Results & Commercial Recommendations:
+## Results & Recommendations:
 
 ### 1. Consumer Behaviour: Environmental Concern Does Not Guarantee Purchasing
 
